@@ -1,1 +1,1 @@
-<small>Your eyes must be really good if you're reading this. Congratulations!</small>
+<small>Disclaimer: Your eyes must be really good if you're reading this. Congratulations!</small>
