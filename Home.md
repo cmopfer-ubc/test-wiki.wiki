@@ -9,7 +9,7 @@ or a link like [this one](https://github.com/cmopfer-ubc/test-wiki/wiki). Here i
 It's pretty because:
 * It has mountains
 * The mist is shining
-* I got caught in sideways hail shortly after taking this picture, so it better be pretty!!!!
+* I got caught in sideways hail shortly after taking this picture, so it better be pretty to make it worthwhile!!
 
 Finally, I will include some code to show how smart I am:
 ```
