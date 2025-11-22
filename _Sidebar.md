@@ -14,3 +14,5 @@
 This is a short description of this website. It is a sample website, so this is sample text. It doesn't _have_ to be here, but it's nice to demonstrate that you can really customize what shows up in this sidebar thing.
 
 ![sunset](https://github.com/user-attachments/assets/92f81b95-07f2-4f09-8a07-5e4034c62527)
+
+Wow, adding an image here even works! What a time to be alive! Truly miraculous!!!
